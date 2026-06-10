@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "builtAt": "2026-06-10T06:00:45.719Z",
+  "bizId": "images",
+  "keyVersion": "v1",
+  "wasmObfuscated": true,
+  "dataPlane": {
+    "contractVersion": "1.0.0",
+    "namespace": "clinics",
+    "indexEntry": "index.json",
+    "resolveStrategy": "convention",
+    "resolveConvention": {
+      "pattern": "{testType}/{id}.json"
+    }
+  },
+  "summary": {
+    "totalFiles": 24,
+    "totalSizeBytes": 2578281,
+    "prefixes": []
+  },
+  "search": {
+    "enabled": false,
+    "tier": 1,
+    "entryCount": 0
+  },
+  "manifest": {
+    "filename": "e5980f19452267465f83f293fd368ae58d2fc04f35f1da1bd44b2acaa5250614.enc",
+    "algorithm": "aes-256-gcm",
+    "ivBase64": "9FET2W1kXH+m6MtA",
+    "tagBase64": "ThemE+OD0NMMCTkJOWs2vA==",
+    "ivLen": 12,
+    "tagLen": 16,
+    "plaintextLen": 8718,
+    "ciphertextLen": 8718
+  },
+  "wasm": {
+    "filename": "48c1930260611c661436ffcf93dc0dca41e1de014274d1dd1fc05bb857e9f0b4.enc",
+    "algorithm": "aes-256-gcm",
+    "ivBase64": "hihNdlzM8+rVGRyB",
+    "tagBase64": "X9LDqnCb5xtoqiNZgQluGg==",
+    "ivLen": 12,
+    "tagLen": 16,
+    "plaintextLen": 29404,
+    "ciphertextLen": 29404
+  },
+  "anchors": [
+    {
+      "index": 2,
+      "filename": "bf1ae689b903b732af82293325f09faedd25930654a07fe8c7d4bf09c9cc0e03.enc"
+    },
+    {
+      "index": 3,
+      "filename": "45f20bf161b1f184c2e9a984c51dbb7ec381eb8e73b80b2a2752d77db3010fbd.enc"
+    },
+    {
+      "index": 4,
+      "filename": "d45eefb7c8862622d27ea43d215b92b22c1e3281787d28c4625293c042083440.enc"
+    }
+  ]
+}
