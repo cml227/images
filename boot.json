@@ -1,17 +1,19 @@
 {
   "schemaVersion": 3,
-  "builtAt": "2026-06-10T06:00:45.719Z",
+  "builtAt": "2026-06-10T06:06:34.355Z",
   "bizId": "images",
   "keyVersion": "v1",
   "wasmObfuscated": true,
   "dataPlane": {
-    "contractVersion": "1.0.0",
-    "namespace": "clinics",
-    "indexEntry": "index.json",
-    "resolveStrategy": "convention",
-    "resolveConvention": {
-      "pattern": "{testType}/{id}.json"
-    }
+    "contractVersion": "2.0.0",
+    "collections": {}
+  },
+  "capabilities": {
+    "collections": false,
+    "getById": false,
+    "list": false,
+    "search": false,
+    "refresh": true
   },
   "summary": {
     "totalFiles": 24,
@@ -24,20 +26,20 @@
     "entryCount": 0
   },
   "manifest": {
-    "filename": "e5980f19452267465f83f293fd368ae58d2fc04f35f1da1bd44b2acaa5250614.enc",
+    "filename": "506b43c1f5ecc677a822ac2fed9300e62aba46319255098da6777bb1bfc6675a.enc",
     "algorithm": "aes-256-gcm",
-    "ivBase64": "9FET2W1kXH+m6MtA",
-    "tagBase64": "ThemE+OD0NMMCTkJOWs2vA==",
+    "ivBase64": "01ZVt6Qb+6qZeXPn",
+    "tagBase64": "n9xxBvzvXc7JnUmapuk0LQ==",
     "ivLen": 12,
     "tagLen": 16,
     "plaintextLen": 8718,
     "ciphertextLen": 8718
   },
   "wasm": {
-    "filename": "48c1930260611c661436ffcf93dc0dca41e1de014274d1dd1fc05bb857e9f0b4.enc",
+    "filename": "7df6f5306438a49b3294b89820c447f5d22e0f29d3813eca4ce901d093ba5ce6.enc",
     "algorithm": "aes-256-gcm",
-    "ivBase64": "hihNdlzM8+rVGRyB",
-    "tagBase64": "X9LDqnCb5xtoqiNZgQluGg==",
+    "ivBase64": "dffYrUM5sXywPCgn",
+    "tagBase64": "6A7g6EB2kHie+tmmcnPvKQ==",
     "ivLen": 12,
     "tagLen": 16,
     "plaintextLen": 29404,
@@ -46,15 +48,15 @@
   "anchors": [
     {
       "index": 2,
-      "filename": "bf1ae689b903b732af82293325f09faedd25930654a07fe8c7d4bf09c9cc0e03.enc"
+      "filename": "4c9079f0cca1eeaec29f69925ecdb3644ef3deb2b635a7ef57174886fc4c8094.enc"
     },
     {
       "index": 3,
-      "filename": "45f20bf161b1f184c2e9a984c51dbb7ec381eb8e73b80b2a2752d77db3010fbd.enc"
+      "filename": "9464d2b3236c600901a2645b03bce895274c4c84df5687db63007f888047702c.enc"
     },
     {
       "index": 4,
-      "filename": "d45eefb7c8862622d27ea43d215b92b22c1e3281787d28c4625293c042083440.enc"
+      "filename": "728be15aa694c00e36933c2249f3a8e92f8ea74b709f0a52b49853c91255787a.enc"
     }
   ]
 }
